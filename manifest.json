@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.16/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.16",
+  "version": "1.0.0",
+  "id": "mail-draft-wrapper-poc-001",
+  "packageName": "com.yourorg.maildraft",
+  "developer": {
+    "name": "Your Org",
+    "websiteUrl": "https://YOUR-APP.azurestaticapps.net",
+    "privacyUrl": "https://YOUR-APP.azurestaticapps.net",
+    "termsOfUseUrl": "https://YOUR-APP.azurestaticapps.net"
+  },
+  "name": {
+    "short": "Mail Wrapper",
+    "full": "Professional Mail Draft Wrapper"
+  },
+  "description": {
+    "short": "Draft professional emails from casual messages",
+    "full": "Write in any language or tone and get a polished professional email instantly using AI."
+  },
+  "icons": {
+    "outline": "outline.png",
+    "color": "color.png"
+  },
+  "accentColor": "#0f6cbd",
+  "staticTabs": [
+    {
+      "entityId": "mailDraftTab",
+      "name": "Mail Wrapper",
+      "contentUrl": "https://YOUR-APP.azurestaticapps.net/index.html",
+      "websiteUrl": "https://YOUR-APP.azurestaticapps.net/index.html",
+      "scopes": ["personal", "team", "groupChat"]
+    }
+  ],
+  "permissions": ["identity", "messageTeamMembers"],
+  "validDomains": ["YOUR-APP.azurestaticapps.net"]
+}
